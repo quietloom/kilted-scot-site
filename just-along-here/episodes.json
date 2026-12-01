@@ -200,5 +200,16 @@
     "thumbnail": null,
     "url": null,
     "publishedDate": null
+  },
+  {
+    "number": 18,
+    "place": "Kinross",
+    "slug": "26-kinross",
+    "title": "Kinross, Perth and Kinross | An 1852 Watch Tower",
+    "summary": "Kinross, Perth and Kinross. Historic Environment Scotland dates the East Burial Ground Watch Tower to 1852 and says it safeguarded against resurrectionists.",
+    "status": "announced",
+    "thumbnail": null,
+    "url": null,
+    "publishedDate": null
   }
 ]
