@@ -163,10 +163,11 @@
     "slug": "19-kinghorn-harbour",
     "title": "Kinghorn Harbour, Fife | Pier Grant Recorded 1698",
     "summary": "Kinghorn Harbour, Fife.",
-    "status": "announced",
-    "thumbnail": null,
-    "url": null,
-    "publishedDate": null
+    "status": "published",
+    "thumbnail": "https://img.youtube.com/vi/q-e2vmVsnQU/maxresdefault.jpg",
+    "url": "https://youtu.be/q-e2vmVsnQU",
+    "notesUrl": "/just-along-here/19-kinghorn-harbour/",
+    "publishedDate": "2026-12-07"
   },
   {
     "number": 15,
