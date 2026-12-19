@@ -223,5 +223,16 @@
     "thumbnail": null,
     "url": null,
     "publishedDate": null
+  },
+  {
+    "number": 20,
+    "place": "Crail",
+    "slug": "28-crail",
+    "title": "Crail, Fife | A Harbour With Medieval Origins",
+    "summary": "Crail, Fife. Historic Environment Scotland says Crail Harbour has medieval origins.",
+    "status": "announced",
+    "thumbnail": null,
+    "url": null,
+    "publishedDate": null
   }
 ]
